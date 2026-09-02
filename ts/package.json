@@ -1,0 +1,21 @@
+{
+  "name": "@raposa/sdk",
+  "version": "0.1.0",
+  "description": "Human approval for AI agents with a signed audit trail — JS/TS client for Raposa Aval.",
+  "type": "module",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "exports": { ".": { "types": "./dist/index.d.ts", "import": "./dist/index.js" } },
+  "files": ["dist", "README.md", "LICENSE"],
+  "engines": { "node": ">=18" },
+  "scripts": {
+    "build": "tsc",
+    "test": "npm run build && node --test test/*.test.mjs"
+  },
+  "keywords": ["human-in-the-loop", "approval", "ai-agents", "audit", "gdpr"],
+  "license": "MIT",
+  "author": "DC ESCRYPT SL <contact@raposa.group>",
+  "homepage": "https://raposa.group",
+  "repository": { "type": "git", "url": "git+https://github.com/agentlabbusiness/raposa-sdk.git" },
+  "devDependencies": { "typescript": "^5.5.0", "@types/node": "^22.0.0" }
+}

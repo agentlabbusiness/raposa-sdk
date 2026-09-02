@@ -1,0 +1,7 @@
+python/.venv/
+**/__pycache__/
+**/*.egg-info/
+python/dist/
+ts/node_modules/
+ts/dist/
+.pytest_cache/

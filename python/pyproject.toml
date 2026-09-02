@@ -1,0 +1,22 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "raposa"
+version = "0.1.0"
+description = "Human approval for AI agents with a signed audit trail — Python client for Raposa Aval."
+readme = "README.md"
+license = "MIT"
+requires-python = ">=3.9"
+authors = [{ name = "DC ESCRYPT SL", email = "contact@raposa.group" }]
+keywords = ["human-in-the-loop", "approval", "ai-agents", "audit", "gdpr"]
+dependencies = []
+
+[project.urls]
+Homepage = "https://raposa.group"
+Documentation = "https://raposa.group/docs/"
+Source = "https://github.com/agentlabbusiness/raposa-sdk"
+
+[project.optional-dependencies]
+test = ["pytest"]
