@@ -9,7 +9,7 @@ hash-chained, exportable audit trail. Both follow the same three rules:
 | Nobody answered in time | do not proceed — `TimedOut`. Silence is not consent |
 
 - [`python/`](python/) — `pip install raposa` · `from raposa import Raposa, Denied, TimedOut`
-- [`ts/`](ts/) — `npm i @raposa/sdk` · `import { Raposa, Denied, TimedOut } from "@raposa/sdk"`
+- [`ts/`](ts/) — `npm i raposa-sdk` · `import { Raposa, Denied, TimedOut } from "raposa-sdk"`
 
 Until the registry releases land, install from this repository:
 `pip install "git+https://github.com/agentlabbusiness/raposa-sdk#subdirectory=python"` ·

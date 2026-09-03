@@ -1,7 +1,7 @@
-# @raposa/sdk
+# raposa-sdk
 
 ```ts
-import { Raposa, Denied, TimedOut } from "@raposa/sdk";
+import { Raposa, Denied, TimedOut } from "raposa-sdk";
 
 const gate = new Raposa();   // reads RAPOSA_API_KEY
 

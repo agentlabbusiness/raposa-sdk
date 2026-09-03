@@ -1,5 +1,5 @@
 /**
- * @raposa/sdk — human approval for AI agents with a signed audit trail.
+ * raposa-sdk — human approval for AI agents with a signed audit trail.
  *
  *   const gate = new Raposa();                       // RAPOSA_API_KEY from the environment
  *   const d = await gate.guard({ action: "refund", context: "order 42", risk: "high", requestedBy: "agent" });

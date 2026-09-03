@@ -1,5 +1,5 @@
 {
-  "name": "@raposa/sdk",
+  "name": "raposa-sdk",
   "version": "0.1.0",
   "description": "Human approval for AI agents with a signed audit trail — JS/TS client for Raposa Aval.",
   "type": "module",
