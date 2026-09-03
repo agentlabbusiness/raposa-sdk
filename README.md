@@ -12,7 +12,7 @@ hash-chained, exportable audit trail. Both follow the same three rules:
 - [`ts/`](ts/) — `npm i raposa-sdk` · `import { Raposa, Denied, TimedOut } from "raposa-sdk"`
 
 Until the registry releases land, install from this repository:
-`pip install "git+https://github.com/agentlabbusiness/raposa-sdk#subdirectory=python"` ·
+`pip install raposa` ·
 `npm i github:agentlabbusiness/raposa-sdk#main` (workspace `ts`).
 
 Free sandbox key (100 approvals a month): https://raposa.group/start/ · Docs: https://raposa.group/docs/ · MIT · DC ESCRYPT SL
