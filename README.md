@@ -15,3 +15,9 @@ Published registry versions: Python `raposa==0.1.0` and TypeScript `raposa-sdk@0
 These are Approval API clients. An approved result is a decision, not an execution receipt. Gate the next step explicitly and verify its external outcome; the SDKs do not perform Stripe execution or enforce actions routed outside Raposa.
 
 Free sandbox key (100 approvals a month): https://raposa.group/start/ · Docs: https://raposa.group/docs/ · MIT · DC ESCRYPT SL
+
+## Where Raposa SDK fits
+
+This client uses the Raposa Aval Approval API. In the protected backend, Agent Core enforces approved actions, Trust Fabric checks required trust evidence, and Interlayer Sync delivers signed receipts. DRIDAM governs structured review, verification, integrity and acceptance; its standalone evidence is separate from Raposa’s production sandbox validation. Financial Execution Safety / Stripe Adapter is a separate backend path with Stripe Sandbox evidence only.
+
+See the [public architecture](https://raposa.group/docs/#workflow-architecture), [client quick start](https://raposa.group/docs/#quick-start) and [verified evidence](https://raposa.group/docs/#verified-results).
